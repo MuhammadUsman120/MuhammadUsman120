@@ -89,11 +89,23 @@
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <p align="center">
-  Hello! I'm Muhammad Usman from Pakistan 🇵🇰
-  <br/>
-  An aspiring developer passionate about technology.
-  <br/>
-  Learning, building and improving every day.
+## 👋 Hi, I'm Muhammad Usman 🇵🇰
+
+### 💻 Web Developer | Open to Work | Tech Enthusiast
+
+I'm a passionate Web Developer focused on building modern, responsive, and user-friendly websites.
+
+🚀 Currently working on practical projects and developing my professional skills.
+
+💼 Open to Work, Freelance Opportunities, and Professional Collaborations.
+
+🛠️ Skills: HTML, CSS, JavaScript, Git & GitHub.
+
+📚 Always learning, creating, and improving through real-world experience.
+
+🎯 My Mission: Turning Creative Ideas Into Digital Reality.
+
+### 💜 BUILD • LEARN • CREATE • GROW
 </p>
 
 ---

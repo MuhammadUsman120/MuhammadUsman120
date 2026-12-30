@@ -107,14 +107,13 @@
 </div>
 
 ---
-
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MuhammadUsman120&show_icons=true&theme=midnight-purple&hide_border=true" width="48%">
+<img src="https://github-stats-extended.vercel.app/api?username=MuhammadUsman120&show_icons=true&theme=midnight-purple&hide_border=true" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadUsman120&layout=compact&theme=midnight-purple&hide_border=true" width="48%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MuhammadUsman120&layout=compact&theme=midnight-purple&hide_border=true" width="48%" />
 
 </div>
 

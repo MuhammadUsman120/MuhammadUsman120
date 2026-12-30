@@ -87,8 +87,8 @@
 ---
 
 <h2 align="center">👨‍💻 ABOUT ME</h2>
+<div align="center">
 
-<p align="center">
 ## 👋 Hi, I'm Muhammad Usman 🇵🇰
 
 ### 💻 Web Developer | Open to Work | Tech Enthusiast
@@ -106,8 +106,8 @@ I'm a passionate Web Developer focused on building modern, responsive, and user-
 🎯 My Mission: Turning Creative Ideas Into Digital Reality.
 
 ### 💜 BUILD • LEARN • CREATE • GROW
-</p>
 
+</div>
 ---
 
 <h2 align="center">⚡ TECH STACK</h2>

@@ -77,10 +77,8 @@
 
 
 <div align="center">
-
-<img src="./banner.png" width="100%" />
-
-<br/>
+  <img src="./usman_banner_with_your_photo.png" width="100%" alt="Muhammad Usman Banner">
+</div>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub;Muhammad+Usman;Developer+%7C+Tech+Enthusiast;Build+Learn+Create+Repeat"/>
 

@@ -112,9 +112,9 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MuhammadUsman120&show_icons=true&theme=midnight-purple&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MuhammadUsman120&show_icons=true&theme=midnight-purple&hide_border=true" width="48%">
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadUsman120&theme=midnight-purple&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadUsman120&layout=compact&theme=midnight-purple&hide_border=true" width="48%">
 
 </div>
 

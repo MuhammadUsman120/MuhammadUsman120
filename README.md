@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B2B,50:6D28D9,100:A855F7&height=220&section=header&text=MUHAMMAD%20USMAN&fontSize=42&fontColor=FFFFFF&desc=FULL%20STACK%20WEB%20DEVELOPER&animation=fadeIn" width="100%">
 
@@ -67,4 +67,81 @@
 <div align="center">
 <h3>Thanks for visiting my profile! 💜</h3>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:5B21B6,100:160B2B&height=110&section=footer" width="100%">
+</div> -->
+
+
+
+
+
+
+
+
+<div align="center">
+
+<img src="./banner.png" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub;Muhammad+Usman;Developer+%7C+Tech+Enthusiast;Build+Learn+Create+Repeat"/>
+
+</div>
+
+---
+
+<h2 align="center">👨‍💻 ABOUT ME</h2>
+
+<p align="center">
+  Hello! I'm Muhammad Usman from Pakistan 🇵🇰
+  <br/>
+  An aspiring developer passionate about technology.
+  <br/>
+  Learning, building and improving every day.
+</p>
+
+---
+
+<h2 align="center">⚡ TECH STACK</h2>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
+
+</div>
+
+---
+
+<h2 align="center">📊 GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MuhammadUsman120&show_icons=true&theme=midnight-purple&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadUsman120&theme=midnight-purple&hide_border=true"/>
+
+</div>
+
+---
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/MuhammadUsman120">
+<img src="https://img.shields.io/badge/GitHub-6C2BD9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/muhammad-usman-120/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 BUILD • LEARN • CREATE • REPEAT
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:6C2BD9,100:00D4FF&height=120&section=footer"/>
+
 </div>
